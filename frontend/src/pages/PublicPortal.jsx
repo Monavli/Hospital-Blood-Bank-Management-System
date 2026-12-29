@@ -111,7 +111,7 @@ const PublicPortal = () => {
                </div>
              </div>
           </div>
-        </motion.div> section
+        </motion.div>
       </section>
 
       {/* Available Blood Groups */}
